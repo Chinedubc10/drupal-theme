@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title>Ice Cream Logo</title>
+  <desc>Two-scoop ice cream with a waffle cone and a cherry on top</desc>
+
+  <!-- subtle shadow -->
+  <ellipse cx="64" cy="114" rx="26" ry="6" fill="#000" opacity=".08"></ellipse>
+
+  <!-- cone -->
+  <path d="M64 118L32 48h64L64 118z" fill="#E7A65A"></path>
+  <!-- waffle lines -->
+  <g stroke="#C9853C" stroke-width="2" opacity=".6">
+    <path d="M42 52l44 60M50 52l36 50M58 52l28 39M66 52l20 29M74 52l12 18M82 52l4 6"></path>
+    <path d="M86 52L42 112M78 52l-36 50M70 52L42 89M62 52L46 73"></path>
+  </g>
+
+  <!-- lower scoop (vanilla) -->
+  <path d="M96 58c0 13.8-14.3 22-32 22S32 71.8 32 58c0-11.6 10.2-22 32-22s32 10.4 32 22z" fill="#F7E7C6"></path>
+
+  <!-- upper scoop (strawberry) -->
+  <path d="M88 42c0 9.9-10.7 16-24 16S40 51.9 40 42c0-8.3 7.7-16 24-16s24 7.7 24 16z" fill="#F48CA8"></path>
+
+  <!-- cherry -->
+  <circle cx="82" cy="28" r="7" fill="#D84A4A"></circle>
+  <path d="M82 28c6-8-2-14-2-14" fill="none" stroke="#5B8B57" stroke-width="2" stroke-linecap="round"></path>
+
+  <!-- sprinkles -->
+  <g stroke-width="3" stroke-linecap="round">
+    <path d="M55 40l6 0" stroke="#5BB1E8"></path>
+    <path d="M66 47l0 6" stroke="#7CC576"></path>
+    <path d="M76 41l6 0" stroke="#F2C14E"></path>
+    <path d="M48 48l0 6" stroke="#AF7AC5"></path>
+  </g>
+
+  <!-- highlight on scoops -->
+  <path d="M54 34c-5 1-8 4-9 8" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"></path>
+  <path d="M70 52c-4 1-6 3-7 5" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"></path>
+</svg>
